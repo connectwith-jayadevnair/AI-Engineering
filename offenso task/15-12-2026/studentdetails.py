@@ -1,0 +1,6 @@
+studentname = input ("Please enter your name: ")
+course = input ("Please enter your course: ")
+college = input ("Please enter your college name: ")
+print( studentname )
+print( course )
+print( college )
